@@ -1,0 +1,69 @@
+/* SecureShare Design Tokens — Dark Navy Blue, White & Teal */
+:root {
+  /* Core Palette */
+  --navy-950: #06101f;
+  --navy-900: #0a192f;
+  --navy-850: #0e223d;
+  --navy-800: #132c4f;
+  --navy-700: #1c3d69;
+  --navy-600: #2b5080;
+
+  --white: #ffffff;
+  --surface-light: #f4f8fb;
+  --surface-muted: #ebf2f8;
+  --border-light: #d5e1ec;
+
+  --teal-700: #0f766e;
+  --teal-600: #0d9488;
+  --teal-500: #14b8a6;
+  --teal-400: #2dd4bf;
+  --teal-300: #5eead4;
+  --teal-100: #ccfbf1;
+  --teal-50: #f0fdfa;
+
+  /* Text Tokens */
+  --text-dark: #0a192f;
+  --text-body: #334a66;
+  --text-muted: #5a728f;
+  --text-on-dark: #f2f7fc;
+  --text-on-dark-muted: #9eb4cc;
+
+  /* Semantic States */
+  --success: #0d9488;
+  --success-bg: #e6f9f6;
+  --warning: #d97706;
+  --warning-bg: #fef3c7;
+  --danger: #dc2626;
+  --danger-bg: #fee2e2;
+  --info: #0284c7;
+  --info-bg: #e0f2fe;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(10, 25, 47, 0.05);
+  --shadow-sm: 0 4px 12px rgba(10, 25, 47, 0.07);
+  --shadow-md: 0 12px 32px rgba(10, 25, 47, 0.1);
+  --shadow-lg: 0 24px 64px rgba(6, 16, 31, 0.18);
+  --shadow-teal: 0 10px 28px rgba(20, 184, 166, 0.28);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 160ms var(--ease-out);
+  --transition-base: 260ms var(--ease-out);
+  --transition-slow: 420ms var(--ease-out);
+
+  /* Layout */
+  --container-max: 1200px;
+  --navbar-height: 76px;
+}

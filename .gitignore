@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+frontend/dist/
+__pycache__/
+*.py[cod]
+
+# Local database & encrypted blobs
+backend/secureshare.db
+backend/storage/*.bin
+!backend/storage/.gitkeep
+server/node_modules/
+server/uploads/encrypted/*.enc
+!server/uploads/encrypted/.gitkeep
+
+# Environment & IDE
+.env
+.env.local
+.vscode/
+.DS_Store
